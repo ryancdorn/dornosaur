@@ -269,3 +269,10 @@ Configured in `C:\Users\ryanc\.claude\settings.json` for ad-hoc Audible/Discogs 
 - Node scripts must use `.cjs` extension (project has `"type": "module"` in package.json)
 - GitHub Actions requires `node-version: 22` — Astro 6 needs Node >=22.12.0
 - `fullWidth={true}` prop on Layout removes all padding — inner sections must manage their own `max-width: 1280px; margin: 0 auto; padding: 0 2.5rem`
+
+## Python & Shell Rules
+- Prefer built-in file tools (`Read`, `Edit`, `Write`, `Glob`, `Grep`) over Bash commands (`cat`, `sed`, `grep`, `find`).
+- Never use inline `python -c` scripts to inspect or modify files; use `Read` and `Edit` instead.
+- Run tests and linters using standard commands (`pytest`, `ruff check`, `mypy`) without piping through `head`, `tail`, or `grep`.
+
+> _Note added by Claude, not part of the rules above:_ the Windows-side books-refresh procedures in **Automation** and `docs/OPERATIONS.md` (`Start-ScheduledTask`, `Get-ScheduledTaskInfo`, re-registering the task, reading `scripts/logs/update-books-*.log`, the `C:\Users\ryanc\audible-auth.json` auth file) stay as documented. They run in PowerShell on Ryan's PC, and those logs and the auth file exist only there (the logs are gitignored), so the file tools in a cloud session can't reach them.

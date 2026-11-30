@@ -25,4 +25,5 @@ scripts/logs/
 .idea/
 
 # Claude Code per-project tooling (preview launch config etc.)
-.claude/
+.claude/*
+!.claude/settings.json

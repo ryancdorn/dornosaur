@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest *)",
+      "Bash(python -m pytest *)",
+      "Bash(uv run pytest *)",
+      "Bash(poetry run pytest *)",
+      "Bash(ruff check *)",
+      "Bash(ruff format *)",
+      "Bash(mypy *)",
+      "Bash(pyright *)",
+      "Bash(black *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ],
+    "ask": [
+      "Bash(pip install *)",
+      "Bash(uv add *)",
+      "Bash(poetry add *)",
+      "Bash(git push *)"
+    ]
+  }
+}
