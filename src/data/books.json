@@ -1109,6 +1109,18 @@
     "owned": true
   },
   {
+    "asin": "B016N9U1XW",
+    "title": "The Silmarillion",
+    "author": "J. R. R. Tolkien",
+    "narrator": "Martin Shaw",
+    "series": "The Lord of the Rings",
+    "seriesNumber": 0,
+    "cover": "https://m.media-amazon.com/images/I/51fL6o4DxBL._SL500_.jpg",
+    "status": "unread",
+    "genre": "fantasy",
+    "owned": false
+  },
+  {
     "asin": "B0030EJV3U",
     "title": "The Hobbit",
     "author": "J. R. R. Tolkien",
@@ -1116,18 +1128,6 @@
     "series": "The Lord of the Rings",
     "seriesNumber": 0.5,
     "cover": "https://m.media-amazon.com/images/I/61-hOsUyOZL._SL500_.jpg",
-    "status": "unread",
-    "genre": "fantasy",
-    "owned": false
-  },
-  {
-    "asin": "B0C5MPMQYX",
-    "title": "The Silmarillion",
-    "author": "J. R. R. Tolkien, Christopher Tolkien — Editor",
-    "narrator": "Andy Serkis",
-    "series": "The Lord of the Rings",
-    "seriesNumber": 0,
-    "cover": "https://m.media-amazon.com/images/I/5167YEsQ6YL._SL500_.jpg",
     "status": "unread",
     "genre": "fantasy",
     "owned": false
@@ -2656,13 +2656,13 @@
     "owned": true
   },
   {
-    "asin": "B00GUTGVEE",
+    "asin": "1473555159",
     "title": "House of Chains",
     "author": "Steven Erikson",
     "narrator": "Michael Page",
     "series": "Malazan Book of the Fallen Series",
     "seriesNumber": 4,
-    "cover": "https://m.media-amazon.com/images/I/51Rh2bzphIL._SL500_.jpg",
+    "cover": "https://m.media-amazon.com/images/I/51wVy++E3WL._SL500_.jpg",
     "status": "unread",
     "genre": "fantasy",
     "owned": false
@@ -4295,6 +4295,18 @@
     "status": "unread",
     "genre": "litrpg",
     "owned": true
+  },
+  {
+    "asin": "B0HTCG91B5",
+    "title": "The Primal Hunter 16: A LitRPG Adventure",
+    "author": "Zogarth",
+    "narrator": "Travis Baldree",
+    "series": "The Primal Hunter",
+    "seriesNumber": 16,
+    "cover": "https://m.media-amazon.com/images/I/51Pw-BdVrJL._SL500_.jpg",
+    "status": "unread",
+    "genre": "litrpg",
+    "owned": false
   },
   {
     "asin": "B07M95PZ78",
